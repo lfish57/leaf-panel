@@ -19,3 +19,7 @@ python -X utf8 plugins/leaf-panel/panel.py open
 - 从注释发起提问时，叶笺会带上对应版本的代码和任务，让原聊天接着回答。
 
 叶笺从本机读取 Codex 聊天记录，默认把面板数据保存在当前用户目录的 `.leaf-panel`。发起提问或使用模型解读时，相应内容会交给所选模型处理。
+
+## 许可证
+
+叶笺采用 [MIT 许可证](LICENSE)。
