@@ -1,0 +1,20 @@
+{
+  "name": "xiaojian-studio",
+  "interface": {
+    "displayName": "小简工作室"
+  },
+  "plugins": [
+    {
+      "name": "leaf-panel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/leaf-panel"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3C/svg%3E">
+<title>叶笺 · 聊天记录</title><link rel="stylesheet" href="/panel.css"><script src="/panel.js" defer></script>
+</head>
+<body>
+<!-- Activity glyphs from the local Codex desktop bundle, 26.1120.6357.0. -->
+<template id="terminal-light-16">
+  <svg class="segmentIcon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+    <path d="M11 8.97461C11.2897 8.97488 11.5254 9.21022 11.5254 9.5C11.5252 9.78962 11.2896 10.0251 11 10.0254H8.667C8.37717 10.0254 8.1418 9.78979 8.14161 9.5C8.14161 9.21006 8.37705 8.97461 8.667 8.97461H11Z" fill="currentColor"/> <path d="M4.79493 6.12891C4.99995 5.92389 5.33209 5.92389 5.53711 6.12891L6.91895 7.51075C7.18896 7.78087 7.18903 8.21918 6.91895 8.48926L5.53711 9.8711C5.3321 10.0758 4.99986 10.0759 4.79493 9.8711C4.59 9.66617 4.59021 9.33396 4.79493 9.12891L5.92383 8L4.79493 6.8711C4.59 6.66617 4.59021 6.33396 4.79493 6.12891Z" fill="currentColor"/> <path d="M11.1065 1.80762C11.4827 1.80762 11.7323 1.80647 11.9492 1.84082C13.0865 2.02112 13.9781 2.91343 14.1582 4.05079C14.1925 4.26758 14.1914 4.51664 14.1914 4.89258V11.1065C14.1914 11.4827 14.1926 11.7323 14.1582 11.9492C13.9779 13.0864 13.0864 13.9779 11.9492 14.1582C11.7323 14.1926 11.4827 14.1914 11.1065 14.1914H4.89258C4.51664 14.1914 4.26758 14.1925 4.05079 14.1582C2.91343 13.9781 2.02112 13.0865 1.84082 11.9492C1.80647 11.7323 1.80762 11.4827 1.80762 11.1065V4.89258C1.80762 4.51667 1.80653 4.26757 1.84082 4.05079C2.02099 2.91331 2.91331 2.02099 4.05079 1.84082C4.26756 1.80653 4.51667 1.80762 4.89258 1.80762H11.1065ZM4.89258 2.8584C4.47657 2.8584 4.32953 2.85978 4.21485 2.87793C3.52666 2.98693 2.98693 3.52666 2.87793 4.21485C2.85978 4.32953 2.8584 4.47657 2.8584 4.89258V11.1065C2.8584 11.5223 2.85982 11.6695 2.87793 11.7842C2.98693 12.4724 3.52666 13.0121 4.21485 13.1211C4.32954 13.1393 4.47651 13.1416 4.89258 13.1416H11.1065C11.5224 13.1416 11.6695 13.1392 11.7842 13.1211C12.4724 13.0121 13.0121 12.4724 13.1211 11.7842C13.1392 11.6695 13.1416 11.5224 13.1416 11.1065V4.89258C13.1416 4.47651 13.1393 4.32954 13.1211 4.21485C13.0121 3.52666 12.4724 2.98693 11.7842 2.87793C11.6695 2.85982 11.5223 2.8584 11.1065 2.8584H4.89258Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+  </svg>
+</template>
+<template id="pencil-light-16">
+  <svg class="segmentIcon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+    <path d="M9.41506 2.54535C10.5566 1.516 12.2884 1.57105 13.3399 2.64105C14.4597 3.72222 14.4959 5.5405 13.3467 6.68988L7.75588 12.2797C7.18583 12.8809 6.45561 13.2881 5.6924 13.4653H5.69045L2.59767 14.1762L2.5967 14.1743C2.4644 14.2058 2.19674 14.2328 1.98342 14.02C1.76937 13.8062 1.79632 13.5371 1.82814 13.4047L2.5381 10.3188C2.71723 9.5224 3.12639 8.8269 3.68752 8.26703L9.30568 2.64887L9.41506 2.54535ZM4.4297 9.01019C3.99658 9.44234 3.69398 9.96492 3.56252 10.5512L3.56154 10.5541L2.99513 13.0063L5.45607 12.4418C6.02206 12.3102 6.56957 12.0068 6.99513 11.558L7.00392 11.5483L11.5254 7.02582L8.96877 4.46918L4.4297 9.01019ZM12.5986 3.38422C11.9258 2.69135 10.7787 2.66298 10.0479 3.39203L10.0469 3.39105L9.71193 3.72602L12.2686 6.28266L12.6045 5.94769C13.3406 5.21146 13.3067 4.06829 12.6113 3.39691L12.5986 3.38422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+  </svg>
+</template>
+<header class="toolbar">
+  <div class="identity"><i class="leaf" aria-hidden="true"></i><strong>叶笺</strong><span class="slash">/</span><span id="chatName">工作台</span></div>
+  <div class="tools">
+    <label class="modelSwitch"><input id="readingSwitch" type="checkbox" role="switch" aria-label="当前聊天的详细讲解"><span aria-hidden="true"></span></label>
+    <button id="personaButton" aria-haspopup="dialog" aria-controls="personaDialog" disabled>人设</button>
+    <button id="modelButton" aria-haspopup="dialog" aria-controls="modelDialog">模型设置</button>
+    <button id="choose" aria-haspopup="dialog" aria-controls="picker" aria-expanded="false">查找轮次</button><button id="sameName" hidden>选择同名聊天</button><button id="sync" aria-pressed="true">跟随上下文</button>
+  </div>
+</header>
+<div class="layout">
+  <nav id="rail" aria-label="轮次刻度"><div id="ticks"></div></nav><div id="tip" role="tooltip" hidden></div>
+  <main id="reader" tabindex="0" aria-label="聊天改动阅读流">
+    <div id="stream"></div><div id="emptyBox"><p id="empty">正在读取聊天记录…</p></div>
+  </main>
+</div>
+<footer class="status"><span id="syncStatus" role="status"></span><span id="connection" role="status">正在连接</span></footer>
+<dialog id="askDialog" aria-labelledby="askTitle">
+  <div class="pickerHead"><h2 id="askTitle">问这段改动</h2><button id="closeAsk" aria-label="关闭提问">×</button></div>
+  <p id="askLocation"></p><pre id="askCode"></pre>
+  <label for="askText">想问什么？</label><textarea id="askText" maxlength="1200" rows="3"></textarea>
+  <p id="askFeedback" role="status"></p><button id="sendAsk">发回原聊天</button>
+</dialog>
+<dialog id="personaDialog" aria-labelledby="personaTitle">
+  <form id="personaForm">
+    <div class="pickerHead"><h2 id="personaTitle">当前聊天的人设卡</h2><button type="button" id="closePersona" aria-label="关闭人设卡">×</button></div>
+    <label for="personaRole">角色</label>
+    <textarea id="personaRole" rows="2" maxlength="300" placeholder="写下角色的名字、身份，或你们的关系"></textarea>
+    <label for="personaManner">相处</label>
+    <textarea id="personaManner" rows="2" maxlength="300" placeholder="希望对方平时怎么和你说话、相处？"></textarea>
+    <div class="personaActions"><label><input id="personaEnabled" type="checkbox"> 使用这张卡</label><button id="savePersona" type="submit">保存</button></div>
+    <p id="personaStatus" role="status" hidden></p>
+  </form>
+</dialog>
+<dialog id="modelDialog" aria-labelledby="modelTitle">
+  <div class="pickerHead"><h2 id="modelTitle">解读模型</h2><button id="closeModel" aria-label="关闭">×</button></div>
+  <label><span><input id="independentReading" type="checkbox"> 启用额外的模型解读</span></label>
+  <label>模型<select id="modelName"></select></label>
+  <label>推理强度<select id="modelEffort"></select></label>
+  <p>点文件旁的「模型解读」时，会把文件名、本轮需求摘要和这份代码改动交给所选模型。较长改动只分析前段。</p>
+  <button id="saveModel">使用此设置</button>
+</dialog>
+<dialog id="chatPicker" aria-labelledby="chatPickerHeading"><div class="pickerHead"><h2 id="chatPickerHeading">选择同名聊天</h2><button id="closeChats" aria-label="关闭">×</button></div><div id="matches"></div></dialog>
+<dialog id="recordDetails" aria-labelledby="recordHeading"><div class="pickerHead"><h2 id="recordHeading">记录详情</h2><button id="closeDetails" aria-label="关闭详情">×</button></div>
+<div id="chart" aria-label="工作流程泳道"></div></dialog>
+<dialog id="picker" aria-labelledby="pickerTitle"><div class="pickerHead"><h2 id="pickerTitle">查找轮次</h2><button id="dismiss" aria-label="关闭">×</button></div>
+<input id="search" aria-label="查找项目、轮次或文件" type="search" placeholder="查找项目、轮次或文件" autocomplete="off">
+<nav id="features" aria-label="选择轮次"></nav><p id="noResults" hidden>没有匹配的轮次。</p></dialog>
+</body></html>

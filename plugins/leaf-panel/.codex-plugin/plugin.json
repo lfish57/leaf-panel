@@ -1,0 +1,18 @@
+{
+  "name": "leaf-panel",
+  "version": "0.3.0",
+  "description": "用中文查看 Codex 实现的功能、实机效果与验证记录。",
+  "author": {
+    "name": "小简"
+  },
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "叶笺 · 功能面板",
+    "shortDescription": "看懂功能进度，回看验证和成品。",
+    "brandColor": "#526d49",
+    "defaultPrompt": [
+      "打开叶笺，查看当前聊天的改动和对应代码。"
+    ]
+  }
+}
